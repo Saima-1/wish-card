@@ -1,0 +1,27 @@
+*{
+    padding: 0%;
+    margin: 0;
+}
+body{
+    background-image: url(./star-confetti.gif);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.container{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+margin: 70px;
+
+
+
+}
+
+.box{
+   margin: 10px;
+   background-color: rgba(240, 128, 128, 0.411);
+   padding-top: 150px;
+}
+h3{
+    font-family:Arial, Helvetica, sans-serif ;
+}
